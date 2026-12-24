@@ -14,6 +14,8 @@ class User(Base):
 
     Phone = Column(Unicode(30), nullable=False)
 
+    FatherName = Column(Unicode(150), nullable=False, server_default=text("''"))
+
     CreatedAt = Column(
         DATETIME2,
         nullable=False,
